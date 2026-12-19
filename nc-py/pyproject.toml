@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nc-ai"
+version = "0.3.0"
+description = "SDK và CLI cho @nc-ai/techai trên Python."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.urls]
+Homepage = "https://github.com/tranthicamthuy09121984-tech/nc-ai/tree/main/nc-py"
+
+[project.scripts]
+techai = "techai:main"
+nc = "techai.nc:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
